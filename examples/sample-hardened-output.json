@@ -1,0 +1,28 @@
+{
+  "tool": "ransomware-incident-response-tabletop-scorer",
+  "version": "1.0.0",
+  "title": "Ransomware Incident Response Tabletop Scorer",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "tabletop-exercise-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "tabletop-exercise-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "tabletop-exercise-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

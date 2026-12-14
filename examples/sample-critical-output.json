@@ -1,0 +1,221 @@
+{
+  "tool": "ransomware-incident-response-tabletop-scorer",
+  "version": "1.0.0",
+  "title": "Ransomware Incident Response Tabletop Scorer",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "tabletop-exercise-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "tabletop-exercise-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "tabletop-exercise-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "tabletop-exercise-1",
+      "id": "isolation_decision_rehearsed",
+      "title": "Isolation decision not rehearsed",
+      "detail": "Hesitation on isolation lets encryption spread segment to segment.",
+      "fix": "Rehearse who can order isolation, on what evidence, in minutes."
+    },
+    {
+      "severity": "critical",
+      "subject": "tabletop-exercise-1",
+      "id": "ransom_decision_policy",
+      "title": "No ransom decision policy",
+      "detail": "Pay-or-not decided under pressure, without legal input, goes wrong.",
+      "fix": "Agree the decision framework, approvers and legal route in advance."
+    },
+    {
+      "severity": "critical",
+      "subject": "tabletop-exercise-2",
+      "id": "isolation_decision_rehearsed",
+      "title": "Isolation decision not rehearsed",
+      "detail": "Hesitation on isolation lets encryption spread segment to segment.",
+      "fix": "Rehearse who can order isolation, on what evidence, in minutes."
+    },
+    {
+      "severity": "critical",
+      "subject": "tabletop-exercise-2",
+      "id": "ransom_decision_policy",
+      "title": "No ransom decision policy",
+      "detail": "Pay-or-not decided under pressure, without legal input, goes wrong.",
+      "fix": "Agree the decision framework, approvers and legal route in advance."
+    },
+    {
+      "severity": "critical",
+      "subject": "tabletop-exercise-3",
+      "id": "isolation_decision_rehearsed",
+      "title": "Isolation decision not rehearsed",
+      "detail": "Hesitation on isolation lets encryption spread segment to segment.",
+      "fix": "Rehearse who can order isolation, on what evidence, in minutes."
+    },
+    {
+      "severity": "critical",
+      "subject": "tabletop-exercise-3",
+      "id": "ransom_decision_policy",
+      "title": "No ransom decision policy",
+      "detail": "Pay-or-not decided under pressure, without legal input, goes wrong.",
+      "fix": "Agree the decision framework, approvers and legal route in advance."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-1",
+      "id": "communications_plan_tested",
+      "title": "Communications plan not tested",
+      "detail": "Customers and regulators hear it from the leak site first.",
+      "fix": "Test internal, customer and regulator notification drafts and timing."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-1",
+      "id": "executive_participation",
+      "title": "Executives did not participate",
+      "detail": "Ransomware is a business crisis, not only an IT incident.",
+      "fix": "Include executive, legal, comms and finance decision-makers."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-1",
+      "id": "recovery_order_defined",
+      "title": "Recovery order not defined",
+      "detail": "Restoring in the wrong order re-encrypts clean systems.",
+      "fix": "Define dependency-ordered recovery with identity first."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-2",
+      "id": "communications_plan_tested",
+      "title": "Communications plan not tested",
+      "detail": "Customers and regulators hear it from the leak site first.",
+      "fix": "Test internal, customer and regulator notification drafts and timing."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-2",
+      "id": "executive_participation",
+      "title": "Executives did not participate",
+      "detail": "Ransomware is a business crisis, not only an IT incident.",
+      "fix": "Include executive, legal, comms and finance decision-makers."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-2",
+      "id": "recovery_order_defined",
+      "title": "Recovery order not defined",
+      "detail": "Restoring in the wrong order re-encrypts clean systems.",
+      "fix": "Define dependency-ordered recovery with identity first."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-3",
+      "id": "communications_plan_tested",
+      "title": "Communications plan not tested",
+      "detail": "Customers and regulators hear it from the leak site first.",
+      "fix": "Test internal, customer and regulator notification drafts and timing."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-3",
+      "id": "executive_participation",
+      "title": "Executives did not participate",
+      "detail": "Ransomware is a business crisis, not only an IT incident.",
+      "fix": "Include executive, legal, comms and finance decision-makers."
+    },
+    {
+      "severity": "high",
+      "subject": "tabletop-exercise-3",
+      "id": "recovery_order_defined",
+      "title": "Recovery order not defined",
+      "detail": "Restoring in the wrong order re-encrypts clean systems.",
+      "fix": "Define dependency-ordered recovery with identity first."
+    },
+    {
+      "severity": "medium",
+      "subject": "tabletop-exercise-1",
+      "id": "backup_restore_included",
+      "title": "Backup restore not part of exercise",
+      "detail": "Plans assuming backups work collapse when restores fail.",
+      "fix": "Include a real restore of one critical service in the exercise."
+    },
+    {
+      "severity": "medium",
+      "subject": "tabletop-exercise-1",
+      "id": "law_enforcement_route",
+      "title": "Law-enforcement route unknown",
+      "detail": "Late reporting loses evidence and support options.",
+      "fix": "Document reporting routes and evidence-preservation duties."
+    },
+    {
+      "severity": "medium",
+      "subject": "tabletop-exercise-2",
+      "id": "backup_restore_included",
+      "title": "Backup restore not part of exercise",
+      "detail": "Plans assuming backups work collapse when restores fail.",
+      "fix": "Include a real restore of one critical service in the exercise."
+    },
+    {
+      "severity": "medium",
+      "subject": "tabletop-exercise-2",
+      "id": "law_enforcement_route",
+      "title": "Law-enforcement route unknown",
+      "detail": "Late reporting loses evidence and support options.",
+      "fix": "Document reporting routes and evidence-preservation duties."
+    },
+    {
+      "severity": "medium",
+      "subject": "tabletop-exercise-3",
+      "id": "backup_restore_included",
+      "title": "Backup restore not part of exercise",
+      "detail": "Plans assuming backups work collapse when restores fail.",
+      "fix": "Include a real restore of one critical service in the exercise."
+    },
+    {
+      "severity": "medium",
+      "subject": "tabletop-exercise-3",
+      "id": "law_enforcement_route",
+      "title": "Law-enforcement route unknown",
+      "detail": "Late reporting loses evidence and support options.",
+      "fix": "Document reporting routes and evidence-preservation duties."
+    },
+    {
+      "severity": "low",
+      "subject": "tabletop-exercise-1",
+      "id": "lessons_tracked_to_closure",
+      "title": "Lessons not tracked to closure",
+      "detail": "Untracked lessons repeat at the next incident.",
+      "fix": "Assign owners and dates, and review closure at the next exercise."
+    },
+    {
+      "severity": "low",
+      "subject": "tabletop-exercise-2",
+      "id": "lessons_tracked_to_closure",
+      "title": "Lessons not tracked to closure",
+      "detail": "Untracked lessons repeat at the next incident.",
+      "fix": "Assign owners and dates, and review closure at the next exercise."
+    },
+    {
+      "severity": "low",
+      "subject": "tabletop-exercise-3",
+      "id": "lessons_tracked_to_closure",
+      "title": "Lessons not tracked to closure",
+      "detail": "Untracked lessons repeat at the next incident.",
+      "fix": "Assign owners and dates, and review closure at the next exercise."
+    }
+  ]
+}

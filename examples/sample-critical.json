@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "exercises": [
+    {
+      "id": "tabletop-exercise-1",
+      "criticality": "critical",
+      "isolation_decision_rehearsed": false,
+      "ransom_decision_policy": false,
+      "executive_participation": false,
+      "communications_plan_tested": false,
+      "recovery_order_defined": false,
+      "backup_restore_included": false,
+      "law_enforcement_route": false,
+      "lessons_tracked_to_closure": false
+    },
+    {
+      "id": "tabletop-exercise-2",
+      "criticality": "high",
+      "isolation_decision_rehearsed": false,
+      "ransom_decision_policy": false,
+      "executive_participation": false,
+      "communications_plan_tested": false,
+      "recovery_order_defined": false,
+      "backup_restore_included": false,
+      "law_enforcement_route": false,
+      "lessons_tracked_to_closure": false
+    },
+    {
+      "id": "tabletop-exercise-3",
+      "criticality": "medium",
+      "isolation_decision_rehearsed": false,
+      "ransom_decision_policy": false,
+      "executive_participation": false,
+      "communications_plan_tested": false,
+      "recovery_order_defined": false,
+      "backup_restore_included": false,
+      "law_enforcement_route": false,
+      "lessons_tracked_to_closure": false
+    }
+  ]
+}

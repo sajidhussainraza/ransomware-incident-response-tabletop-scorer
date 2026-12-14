@@ -1,0 +1,86 @@
+Ransomware Incident Response Tabletop Scorer
+============================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - tabletop-exercise-1: 0.0/100 (critical)
+  - tabletop-exercise-2: 0.0/100 (high)
+  - tabletop-exercise-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] tabletop-exercise-1: Isolation decision not rehearsed
+  Hesitation on isolation lets encryption spread segment to segment.
+  Fix: Rehearse who can order isolation, on what evidence, in minutes.
+[CRITICAL] tabletop-exercise-1: No ransom decision policy
+  Pay-or-not decided under pressure, without legal input, goes wrong.
+  Fix: Agree the decision framework, approvers and legal route in advance.
+[CRITICAL] tabletop-exercise-2: Isolation decision not rehearsed
+  Hesitation on isolation lets encryption spread segment to segment.
+  Fix: Rehearse who can order isolation, on what evidence, in minutes.
+[CRITICAL] tabletop-exercise-2: No ransom decision policy
+  Pay-or-not decided under pressure, without legal input, goes wrong.
+  Fix: Agree the decision framework, approvers and legal route in advance.
+[CRITICAL] tabletop-exercise-3: Isolation decision not rehearsed
+  Hesitation on isolation lets encryption spread segment to segment.
+  Fix: Rehearse who can order isolation, on what evidence, in minutes.
+[CRITICAL] tabletop-exercise-3: No ransom decision policy
+  Pay-or-not decided under pressure, without legal input, goes wrong.
+  Fix: Agree the decision framework, approvers and legal route in advance.
+[HIGH] tabletop-exercise-1: Communications plan not tested
+  Customers and regulators hear it from the leak site first.
+  Fix: Test internal, customer and regulator notification drafts and timing.
+[HIGH] tabletop-exercise-1: Executives did not participate
+  Ransomware is a business crisis, not only an IT incident.
+  Fix: Include executive, legal, comms and finance decision-makers.
+[HIGH] tabletop-exercise-1: Recovery order not defined
+  Restoring in the wrong order re-encrypts clean systems.
+  Fix: Define dependency-ordered recovery with identity first.
+[HIGH] tabletop-exercise-2: Communications plan not tested
+  Customers and regulators hear it from the leak site first.
+  Fix: Test internal, customer and regulator notification drafts and timing.
+[HIGH] tabletop-exercise-2: Executives did not participate
+  Ransomware is a business crisis, not only an IT incident.
+  Fix: Include executive, legal, comms and finance decision-makers.
+[HIGH] tabletop-exercise-2: Recovery order not defined
+  Restoring in the wrong order re-encrypts clean systems.
+  Fix: Define dependency-ordered recovery with identity first.
+[HIGH] tabletop-exercise-3: Communications plan not tested
+  Customers and regulators hear it from the leak site first.
+  Fix: Test internal, customer and regulator notification drafts and timing.
+[HIGH] tabletop-exercise-3: Executives did not participate
+  Ransomware is a business crisis, not only an IT incident.
+  Fix: Include executive, legal, comms and finance decision-makers.
+[HIGH] tabletop-exercise-3: Recovery order not defined
+  Restoring in the wrong order re-encrypts clean systems.
+  Fix: Define dependency-ordered recovery with identity first.
+[MEDIUM] tabletop-exercise-1: Backup restore not part of exercise
+  Plans assuming backups work collapse when restores fail.
+  Fix: Include a real restore of one critical service in the exercise.
+[MEDIUM] tabletop-exercise-1: Law-enforcement route unknown
+  Late reporting loses evidence and support options.
+  Fix: Document reporting routes and evidence-preservation duties.
+[MEDIUM] tabletop-exercise-2: Backup restore not part of exercise
+  Plans assuming backups work collapse when restores fail.
+  Fix: Include a real restore of one critical service in the exercise.
+[MEDIUM] tabletop-exercise-2: Law-enforcement route unknown
+  Late reporting loses evidence and support options.
+  Fix: Document reporting routes and evidence-preservation duties.
+[MEDIUM] tabletop-exercise-3: Backup restore not part of exercise
+  Plans assuming backups work collapse when restores fail.
+  Fix: Include a real restore of one critical service in the exercise.
+[MEDIUM] tabletop-exercise-3: Law-enforcement route unknown
+  Late reporting loses evidence and support options.
+  Fix: Document reporting routes and evidence-preservation duties.
+[LOW] tabletop-exercise-1: Lessons not tracked to closure
+  Untracked lessons repeat at the next incident.
+  Fix: Assign owners and dates, and review closure at the next exercise.
+[LOW] tabletop-exercise-2: Lessons not tracked to closure
+  Untracked lessons repeat at the next incident.
+  Fix: Assign owners and dates, and review closure at the next exercise.
+[LOW] tabletop-exercise-3: Lessons not tracked to closure
+  Untracked lessons repeat at the next incident.
+  Fix: Assign owners and dates, and review closure at the next exercise.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
